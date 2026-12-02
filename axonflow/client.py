@@ -2992,10 +2992,11 @@ class AxonFlow:
         """Simulate all active policies against input (dry run).
 
         Deprecated: the platform deprecates ``POST /api/v1/policies/simulate`` in
-        v11.0.0 and removes it in v11.1. It stamps ``Deprecation``,
-        ``X-AxonFlow-Removed-In: v11.1`` and a ``Link`` to ``/api/v1/typed-policies`` on
-        every response, and this client reports the route once through
-        :class:`PlatformRouteDeprecationWarning`. It keeps answering until v11.1; on a
+        v11.0.0 and removes it in v12.0. It stamps ``Deprecation``,
+        ``X-AxonFlow-Removed-In`` (``v11.1`` on a v11.0.0 platform, ``v12.0`` from
+        v11.1.0) and a ``Link`` to ``/api/v1/typed-policies`` on every response, and
+        this client reports the route once through
+        :class:`PlatformRouteDeprecationWarning`. It keeps answering until v12.0; on a
         v11.0.0 platform its result comes from the legacy engine, which no longer
         decides, so it does not predict what the platform enforces. Policy is
         authored and tested through the typed policy methods (see
@@ -3057,10 +3058,11 @@ class AxonFlow:
         """Test a single policy against multiple inputs.
 
         Deprecated: the platform deprecates ``POST /api/v1/policies/impact-report`` in
-        v11.0.0 and removes it in v11.1. It stamps ``Deprecation``,
-        ``X-AxonFlow-Removed-In: v11.1`` and a ``Link`` to ``/api/v1/typed-policies`` on
-        every response, and this client reports the route once through
-        :class:`PlatformRouteDeprecationWarning`. It keeps answering until v11.1; on a
+        v11.0.0 and removes it in v12.0. It stamps ``Deprecation``,
+        ``X-AxonFlow-Removed-In`` (``v11.1`` on a v11.0.0 platform, ``v12.0`` from
+        v11.1.0) and a ``Link`` to ``/api/v1/typed-policies`` on every response, and
+        this client reports the route once through
+        :class:`PlatformRouteDeprecationWarning`. It keeps answering until v12.0; on a
         v11.0.0 platform its result comes from the legacy engine, which no longer
         decides, so it does not predict what the platform enforces. Policy is
         authored and tested through the typed policy methods (see
@@ -3120,10 +3122,11 @@ class AxonFlow:
         """Detect conflicts between active policies.
 
         Deprecated: the platform deprecates ``POST /api/v1/policies/conflicts`` in
-        v11.0.0 and removes it in v11.1. It stamps ``Deprecation``,
-        ``X-AxonFlow-Removed-In: v11.1`` and a ``Link`` to ``/api/v1/typed-policies`` on
-        every response, and this client reports the route once through
-        :class:`PlatformRouteDeprecationWarning`. It keeps answering until v11.1; on a
+        v11.0.0 and removes it in v12.0. It stamps ``Deprecation``,
+        ``X-AxonFlow-Removed-In`` (``v11.1`` on a v11.0.0 platform, ``v12.0`` from
+        v11.1.0) and a ``Link`` to ``/api/v1/typed-policies`` on every response, and
+        this client reports the route once through
+        :class:`PlatformRouteDeprecationWarning`. It keeps answering until v12.0; on a
         v11.0.0 platform its result comes from the legacy engine, which no longer
         decides, so it does not predict what the platform enforces. Policy is
         authored and tested through the typed policy methods (see
@@ -8875,10 +8878,11 @@ class SyncAxonFlow:
         """Simulate all active policies against input (dry run).
 
         Deprecated: the platform deprecates ``POST /api/v1/policies/simulate`` in
-        v11.0.0 and removes it in v11.1. It stamps ``Deprecation``,
-        ``X-AxonFlow-Removed-In: v11.1`` and a ``Link`` to ``/api/v1/typed-policies`` on
-        every response, and this client reports the route once through
-        :class:`PlatformRouteDeprecationWarning`. It keeps answering until v11.1; on a
+        v11.0.0 and removes it in v12.0. It stamps ``Deprecation``,
+        ``X-AxonFlow-Removed-In`` (``v11.1`` on a v11.0.0 platform, ``v12.0`` from
+        v11.1.0) and a ``Link`` to ``/api/v1/typed-policies`` on every response, and
+        this client reports the route once through
+        :class:`PlatformRouteDeprecationWarning`. It keeps answering until v12.0; on a
         v11.0.0 platform its result comes from the legacy engine, which no longer
         decides, so it does not predict what the platform enforces. Policy is
         authored and tested through the typed policy methods (see
@@ -8902,10 +8906,11 @@ class SyncAxonFlow:
         """Test a single policy against multiple inputs.
 
         Deprecated: the platform deprecates ``POST /api/v1/policies/impact-report`` in
-        v11.0.0 and removes it in v11.1. It stamps ``Deprecation``,
-        ``X-AxonFlow-Removed-In: v11.1`` and a ``Link`` to ``/api/v1/typed-policies`` on
-        every response, and this client reports the route once through
-        :class:`PlatformRouteDeprecationWarning`. It keeps answering until v11.1; on a
+        v11.0.0 and removes it in v12.0. It stamps ``Deprecation``,
+        ``X-AxonFlow-Removed-In`` (``v11.1`` on a v11.0.0 platform, ``v12.0`` from
+        v11.1.0) and a ``Link`` to ``/api/v1/typed-policies`` on every response, and
+        this client reports the route once through
+        :class:`PlatformRouteDeprecationWarning`. It keeps answering until v12.0; on a
         v11.0.0 platform its result comes from the legacy engine, which no longer
         decides, so it does not predict what the platform enforces. Policy is
         authored and tested through the typed policy methods (see
@@ -8920,10 +8925,11 @@ class SyncAxonFlow:
         """Detect conflicts between active policies.
 
         Deprecated: the platform deprecates ``POST /api/v1/policies/conflicts`` in
-        v11.0.0 and removes it in v11.1. It stamps ``Deprecation``,
-        ``X-AxonFlow-Removed-In: v11.1`` and a ``Link`` to ``/api/v1/typed-policies`` on
-        every response, and this client reports the route once through
-        :class:`PlatformRouteDeprecationWarning`. It keeps answering until v11.1; on a
+        v11.0.0 and removes it in v12.0. It stamps ``Deprecation``,
+        ``X-AxonFlow-Removed-In`` (``v11.1`` on a v11.0.0 platform, ``v12.0`` from
+        v11.1.0) and a ``Link`` to ``/api/v1/typed-policies`` on every response, and
+        this client reports the route once through
+        :class:`PlatformRouteDeprecationWarning`. It keeps answering until v12.0; on a
         v11.0.0 platform its result comes from the legacy engine, which no longer
         decides, so it does not predict what the platform enforces. Policy is
         authored and tested through the typed policy methods (see
